@@ -1,7 +1,7 @@
 {
   "name": "lcd-lens",
-  "version": "1.0.0",
-  "description": "LCD is the lens only. Look: their function set vs our demand. Not llmve-translate. Not SI. Not unit-join.",
-  "homepage": "https://github.com/Fractal-Deployment/lcd-lens",
+  "version": "1.1.0",
+  "description": "LCD is the lens only. Look: Meet = cl(collection) cap cl(demand) under P6. Empty meet -> look elsewhere / let-fail. Do not convert. Not llmve-translate. Not SI. Not unit-join.",
+  "homepage": "https://github.com/Jadon-Fox/lcd-lens",
   "license": "MIT"
 }
