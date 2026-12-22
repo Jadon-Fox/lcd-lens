@@ -37,6 +37,7 @@ Cross-domain correspondences in this meet are exact functional isomorphisms and 
 | Put collected math onto Mythos / substrate-friction pathway | `llmve-translate` |
 | Terms, Bipolar `P6` FCA lock, `QuickXplain` MUS | `lcd-glossary-integrity` |
 | Unlike physical/measurement units | `unit-join` |
+| Multi-author concordance, `S47`-pure costume stripping & anti-Hegelian elimination | `newton-concordance` |
 | Pool recorrection | not this |
 
 **Guard (three laws on function sets, only when function-set data is present):**
